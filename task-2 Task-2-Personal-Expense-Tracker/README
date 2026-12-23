@@ -1,0 +1,37 @@
+
+# Personal Expense Tracker
+
+## Project Overview
+The Personal Expense Tracker is a Python-based application that helps users manage and track their daily expenses.
+
+## Features
+- Add daily expenses
+- View all expense records
+- Calculate total expenses
+- Generate category-wise expense summaries
+- Search expenses by name
+- Delete expense records
+- Automatically save expense data using JSON file handling
+
+## Technologies Used
+- Python 3
+- JSON
+- File Handling
+- Functions
+- Lists and Dictionaries
+- Datetime Module
+
+## How to Run
+1. Install Python 3.
+2. Open the project folder in VS Code.
+3. Run the following command:
+
+```bash
+python personal_expense_tracker.py
+```
+
+## Project Type
+Python Programming Internship Project – CodeAlpha
+
+## Author
+Triveni

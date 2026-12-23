@@ -1,0 +1,14 @@
+[
+    {
+        "Title": "pizza",
+        "Category": "food",
+        "Amount": 250.0,
+        "Date": "2026-12-23"
+    },
+    {
+        "Title": "biriyani",
+        "Category": "food",
+        "Amount": 240.0,
+        "Date": "2026-12-23"
+    }
+]
