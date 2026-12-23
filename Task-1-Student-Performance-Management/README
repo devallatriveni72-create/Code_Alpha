@@ -1,0 +1,33 @@
+# Student Performance Management System
+
+## Project Description
+A Python-based Student Performance Management System that helps manage student academic records.
+
+## Features
+- Add student details
+- Store subject marks
+- Calculate total and percentage
+- Automatically calculate grades
+- Display student records
+- Search students using roll number
+- Delete student records
+- Save records using JSON file handling
+
+## Technologies Used
+- Python 3
+- JSON
+- File Handling
+- Functions
+- Lists and Dictionaries
+
+## How to Run
+1. Install Python.
+2. Open the project folder in VS Code.
+3. Run the command:
+
+```bash
+python studentperformancemanagemet_system.py
+```
+
+## Author
+Triveni

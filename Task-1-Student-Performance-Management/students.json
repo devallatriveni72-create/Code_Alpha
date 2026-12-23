@@ -1,0 +1,16 @@
+[
+    {
+        "Name": "Mahitha",
+        "Roll Number": "24",
+        "Marks": [
+            98.0,
+            97.0,
+            89.0,
+            99.0,
+            100.0
+        ],
+        "Total": 483.0,
+        "Percentage": 96.6,
+        "Grade": "A+"
+    }
+]
